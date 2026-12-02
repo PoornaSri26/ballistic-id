@@ -1,0 +1,33 @@
+# 1-minute smoke config: proves the code paths, produces numbers that mean nothing.
+protocol: cartridge_case_matching
+
+data:
+  root: data/smoke
+  n_firearms: 8
+  casings_per_firearm: 5
+  size: 48
+  seed: 0
+
+split:
+  protocol: firearm
+  seed: 0
+
+model:
+  width: 8
+  emb: 32
+  modality: breech
+
+train:
+  epochs: 2
+  steps_per_epoch: 3
+  firearms_per_batch: 2
+  casings_per_firearm: 2
+  lr: 0.003
+  weight_decay: 0.01
+  triplet_margin: 0.4
+
+eval:
+  max_pairs: 300
+  rotation_search: false
+
+seeds: [0]

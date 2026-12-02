@@ -1,0 +1,300 @@
+{
+  "by_group": [
+    {
+      "ammo": "9mm-fmj",
+      "auc": 0.495,
+      "n_pairs": 45,
+      "n_same": 20
+    }
+  ],
+  "caveat": "synthetic cartridge cases unless data.root points at NBTRD/E3/NBIDE",
+  "checkpoint": "checkpoints/smoke_seed0/best.pt",
+  "cmc_baseline": {
+    "auc_subset": 1.0,
+    "n_pairs": 45,
+    "note": "cmc-lite is correlation-over-rotations, not congruent matching cells",
+    "siamese_auc_on_same_subset": 0.495
+  },
+  "likelihood_ratio": {
+    "abstain": {
+      "abstain_rate": 1.0,
+      "band": [
+        0.1,
+        10.0
+      ],
+      "diff_calls": 0,
+      "error_rate_among_decisions": null,
+      "errors_among_decisions": 0,
+      "n": 45,
+      "note": "compare with examiner hard-error rates ~0.93% false-positive / 1.87% false-negative (cartridge cases, FBI/Ames-type study) at a different, unstated inconclusive policy",
+      "same_calls": 0
+    },
+    "available": true,
+    "calibration_source": "validation pairs (different firearms from test)",
+    "skip_reason": null,
+    "tippett": [
+      {
+        "log10_lr": -9.441192109487484e-05,
+        "p_diff_at_least": 1.0,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -9.284009171694254e-05,
+        "p_diff_at_least": 0.96,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -9.126826233901024e-05,
+        "p_diff_at_least": 0.92,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -8.969643296107794e-05,
+        "p_diff_at_least": 0.92,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -8.812460358314563e-05,
+        "p_diff_at_least": 0.92,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -8.655277420521333e-05,
+        "p_diff_at_least": 0.92,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -8.498094482728103e-05,
+        "p_diff_at_least": 0.92,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -8.340911544934873e-05,
+        "p_diff_at_least": 0.88,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -8.183728607141644e-05,
+        "p_diff_at_least": 0.88,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -8.026545669348413e-05,
+        "p_diff_at_least": 0.88,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -7.869362731555184e-05,
+        "p_diff_at_least": 0.88,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -7.712179793761954e-05,
+        "p_diff_at_least": 0.88,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -7.554996855968724e-05,
+        "p_diff_at_least": 0.88,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -7.397813918175494e-05,
+        "p_diff_at_least": 0.88,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -7.240630980382264e-05,
+        "p_diff_at_least": 0.84,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -7.083448042589033e-05,
+        "p_diff_at_least": 0.84,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -6.926265104795803e-05,
+        "p_diff_at_least": 0.84,
+        "p_same_at_least": 0.95
+      },
+      {
+        "log10_lr": -6.769082167002573e-05,
+        "p_diff_at_least": 0.8,
+        "p_same_at_least": 0.95
+      },
+      {
+        "log10_lr": -6.611899229209343e-05,
+        "p_diff_at_least": 0.8,
+        "p_same_at_least": 0.95
+      },
+      {
+        "log10_lr": -6.454716291416113e-05,
+        "p_diff_at_least": 0.8,
+        "p_same_at_least": 0.85
+      },
+      {
+        "log10_lr": -6.297533353622883e-05,
+        "p_diff_at_least": 0.76,
+        "p_same_at_least": 0.85
+      },
+      {
+        "log10_lr": -6.140350415829654e-05,
+        "p_diff_at_least": 0.72,
+        "p_same_at_least": 0.85
+      },
+      {
+        "log10_lr": -5.983167478036423e-05,
+        "p_diff_at_least": 0.72,
+        "p_same_at_least": 0.85
+      },
+      {
+        "log10_lr": -5.825984540243193e-05,
+        "p_diff_at_least": 0.72,
+        "p_same_at_least": 0.85
+      },
+      {
+        "log10_lr": -5.668801602449963e-05,
+        "p_diff_at_least": 0.72,
+        "p_same_at_least": 0.85
+      },
+      {
+        "log10_lr": -5.511618664656733e-05,
+        "p_diff_at_least": 0.72,
+        "p_same_at_least": 0.75
+      },
+      {
+        "log10_lr": -5.3544357268635026e-05,
+        "p_diff_at_least": 0.68,
+        "p_same_at_least": 0.7
+      },
+      {
+        "log10_lr": -5.1972527890702725e-05,
+        "p_diff_at_least": 0.68,
+        "p_same_at_least": 0.6
+      },
+      {
+        "log10_lr": -5.040069851277043e-05,
+        "p_diff_at_least": 0.68,
+        "p_same_at_least": 0.55
+      },
+      {
+        "log10_lr": -4.882886913483813e-05,
+        "p_diff_at_least": 0.68,
+        "p_same_at_least": 0.55
+      },
+      {
+        "log10_lr": -4.725703975690583e-05,
+        "p_diff_at_least": 0.56,
+        "p_same_at_least": 0.55
+      },
+      {
+        "log10_lr": -4.5685210378973527e-05,
+        "p_diff_at_least": 0.56,
+        "p_same_at_least": 0.45
+      },
+      {
+        "log10_lr": -4.4113381001041225e-05,
+        "p_diff_at_least": 0.48,
+        "p_same_at_least": 0.4
+      },
+      {
+        "log10_lr": -4.2541551623108924e-05,
+        "p_diff_at_least": 0.48,
+        "p_same_at_least": 0.4
+      },
+      {
+        "log10_lr": -4.096972224517662e-05,
+        "p_diff_at_least": 0.48,
+        "p_same_at_least": 0.4
+      },
+      {
+        "log10_lr": -3.939789286724432e-05,
+        "p_diff_at_least": 0.4,
+        "p_same_at_least": 0.35
+      },
+      {
+        "log10_lr": -3.782606348931202e-05,
+        "p_diff_at_least": 0.4,
+        "p_same_at_least": 0.3
+      },
+      {
+        "log10_lr": -3.6254234111379726e-05,
+        "p_diff_at_least": 0.36,
+        "p_same_at_least": 0.3
+      },
+      {
+        "log10_lr": -3.4682404733447424e-05,
+        "p_diff_at_least": 0.36,
+        "p_same_at_least": 0.3
+      },
+      {
+        "log10_lr": -3.3110575355515116e-05,
+        "p_diff_at_least": 0.32,
+        "p_same_at_least": 0.2
+      },
+      {
+        "log10_lr": -3.1538745977582815e-05,
+        "p_diff_at_least": 0.28,
+        "p_same_at_least": 0.2
+      },
+      {
+        "log10_lr": -2.9966916599650527e-05,
+        "p_diff_at_least": 0.16,
+        "p_same_at_least": 0.2
+      },
+      {
+        "log10_lr": -2.8395087221718226e-05,
+        "p_diff_at_least": 0.16,
+        "p_same_at_least": 0.2
+      },
+      {
+        "log10_lr": -2.6823257843785925e-05,
+        "p_diff_at_least": 0.16,
+        "p_same_at_least": 0.2
+      },
+      {
+        "log10_lr": -2.5251428465853623e-05,
+        "p_diff_at_least": 0.16,
+        "p_same_at_least": 0.15
+      },
+      {
+        "log10_lr": -2.3679599087921322e-05,
+        "p_diff_at_least": 0.16,
+        "p_same_at_least": 0.1
+      },
+      {
+        "log10_lr": -2.210776970998902e-05,
+        "p_diff_at_least": 0.16,
+        "p_same_at_least": 0.1
+      },
+      {
+        "log10_lr": -2.053594033205672e-05,
+        "p_diff_at_least": 0.12,
+        "p_same_at_least": 0.1
+      },
+      {
+        "log10_lr": -1.8964110954124418e-05,
+        "p_diff_at_least": 0.08,
+        "p_same_at_least": 0.1
+      },
+      {
+        "log10_lr": -1.7392281576192113e-05,
+        "p_diff_at_least": 0.0,
+        "p_same_at_least": 0.05
+      }
+    ]
+  },
+  "overall": {
+    "auc": 0.495,
+    "cllr": 0.9999978131698888,
+    "ece": 0.055529000852092114,
+    "n_pairs": 45,
+    "n_same": 20,
+    "n_val_diff": 25,
+    "n_val_same": 20
+  },
+  "rotation_search": false,
+  "run_id": "smoke_seed0",
+  "split_protocol": "firearm"
+}

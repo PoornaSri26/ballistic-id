@@ -1,0 +1,30 @@
+{
+  "firearms": {
+    "test": [
+      "F002",
+      "F004"
+    ],
+    "train": [
+      "F000",
+      "F001",
+      "F005",
+      "F007"
+    ],
+    "val": [
+      "F003",
+      "F006"
+    ]
+  },
+  "hash": {
+    "test": "5d8dcb0685e31faafc9f302473336ea4ac8445e7",
+    "train": "82c19023a57e6d48916eed3be1fac7db62b7164c",
+    "val": "2a9eedc8ed4d319d0c7b380c3b6b6ed2f0ea6a8e"
+  },
+  "n": {
+    "test": 10,
+    "train": 20,
+    "val": 10
+  },
+  "note": "never report a pair score where both casings came from one training firearm",
+  "protocol": "firearm"
+}

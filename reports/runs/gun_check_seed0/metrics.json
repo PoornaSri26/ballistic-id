@@ -1,0 +1,19 @@
+{
+  "best_epoch": 2,
+  "best_val_auc": 0.7892638888888889,
+  "caveat": "synthetic cartridge cases unless data.root points at NBTRD/E3/NBIDE",
+  "config": "configs/nist_firearm_disjoint.yaml",
+  "git_commit": "c6688c4",
+  "n": {
+    "test": 60,
+    "train": 140,
+    "val": 40
+  },
+  "n_params": 62256,
+  "run_id": "gun_check_seed0",
+  "seed": 0,
+  "split_hash": "4756110c798030a5cac04e3d4e8bc0f82a6844ae",
+  "split_protocol": "firearm",
+  "test_auc": 0.7489086419753087,
+  "wall_seconds": 43.3
+}

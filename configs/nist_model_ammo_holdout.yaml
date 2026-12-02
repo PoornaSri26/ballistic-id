@@ -1,0 +1,36 @@
+# Generalisation stress test: hold out an entire firearm model + ammunition combination.
+#
+# This is the split that predicts field behaviour: a lab buys a new model, and the tool must
+# still work. Combos are (model, ammo) pairs; `heldout_index: -1` takes the last one.
+protocol: cartridge_case_matching
+
+data:
+  root: data/synthetic
+  n_firearms: 24
+  casings_per_firearm: 10
+  size: 96
+  seed: 0
+
+split:
+  protocol: model_ammo
+  heldout_index: -1
+
+model:
+  width: 16
+  emb: 96
+  modality: breech
+
+train:
+  epochs: 12
+  steps_per_epoch: 20
+  firearms_per_batch: 6
+  casings_per_firearm: 4
+  lr: 0.001
+  weight_decay: 0.01
+  triplet_margin: 0.4
+
+eval:
+  max_pairs: 2000
+  rotation_search: false
+
+seeds: [0, 1, 2]

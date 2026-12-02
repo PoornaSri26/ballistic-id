@@ -1,0 +1,24 @@
+{
+  "best_epochs": [
+    10,
+    5,
+    7
+  ],
+  "best_val_auc": {
+    "mean": 0.838391975308642,
+    "n": 3,
+    "std": 0.030484070888919634
+  },
+  "note": "model seed varies; the firearm split is fixed so the test set is identical across seeds",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "split_protocol": "firearm",
+  "test_auc": {
+    "mean": 0.778512757201646,
+    "n": 3,
+    "std": 0.009716305182236247
+  }
+}

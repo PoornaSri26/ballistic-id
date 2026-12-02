@@ -1,0 +1,8 @@
+torch>=2.2
+numpy>=1.26
+scikit-learn>=1.4      # ROC-AUC
+PyYAML>=6.0
+# optional, for the real pipeline:
+# x3p>=0.1             # X3P topography reader (heights in metres)
+# cmcR                  # R reference implementation of Congruent Matching Cells
+# wandb>=0.17

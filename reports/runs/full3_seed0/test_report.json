@@ -1,0 +1,318 @@
+{
+  "by_group": [
+    {
+      "auc": 0.7963333333333333,
+      "model": "pistol-B",
+      "n_pairs": 190,
+      "n_same": 90
+    },
+    {
+      "auc": 0.702716049382716,
+      "model": "revolver-C",
+      "n_pairs": 435,
+      "n_same": 135
+    },
+    {
+      "ammo": "9mm-fmj",
+      "auc": 0.7725462962962963,
+      "n_pairs": 780,
+      "n_same": 180
+    },
+    {
+      "ammo": "9mm-jhp",
+      "auc": 0.9216666666666667,
+      "n_pairs": 190,
+      "n_same": 90
+    }
+  ],
+  "caveat": "synthetic cartridge cases unless data.root points at NBTRD/E3/NBIDE",
+  "checkpoint": "checkpoints/full3_seed0/best.pt",
+  "cmc_baseline": {
+    "auc_subset": 0.8744537079660603,
+    "n_pairs": 1200,
+    "note": "cmc-lite is correlation-over-rotations, not congruent matching cells",
+    "siamese_auc_on_same_subset": 0.7969129172136692
+  },
+  "likelihood_ratio": {
+    "abstain": {
+      "abstain_rate": 0.7717514124293785,
+      "band": [
+        0.1,
+        10.0
+      ],
+      "diff_calls": 346,
+      "error_rate_among_decisions": 0.05693069306930693,
+      "errors_among_decisions": 23,
+      "n": 1770,
+      "note": "compare with examiner hard-error rates ~0.93% false-positive / 1.87% false-negative (cartridge cases, FBI/Ames-type study) at a different, unstated inconclusive policy",
+      "same_calls": 58
+    },
+    "available": true,
+    "calibration_source": "validation pairs (different firearms from test)",
+    "skip_reason": null,
+    "tippett": [
+      {
+        "log10_lr": -1.6989700043360187,
+        "p_diff_at_least": 1.0,
+        "p_same_at_least": 1.0
+      },
+      {
+        "log10_lr": -1.6398376861557171,
+        "p_diff_at_least": 0.9046666666666666,
+        "p_same_at_least": 0.9888888888888889
+      },
+      {
+        "log10_lr": -1.5807053679754153,
+        "p_diff_at_least": 0.9033333333333333,
+        "p_same_at_least": 0.9888888888888889
+      },
+      {
+        "log10_lr": -1.5215730497951134,
+        "p_diff_at_least": 0.902,
+        "p_same_at_least": 0.9888888888888889
+      },
+      {
+        "log10_lr": -1.4624407316148118,
+        "p_diff_at_least": 0.8993333333333333,
+        "p_same_at_least": 0.9888888888888889
+      },
+      {
+        "log10_lr": -1.4033084134345102,
+        "p_diff_at_least": 0.896,
+        "p_same_at_least": 0.9888888888888889
+      },
+      {
+        "log10_lr": -1.3441760952542083,
+        "p_diff_at_least": 0.8753333333333333,
+        "p_same_at_least": 0.9740740740740741
+      },
+      {
+        "log10_lr": -1.2850437770739065,
+        "p_diff_at_least": 0.8473333333333334,
+        "p_same_at_least": 0.9740740740740741
+      },
+      {
+        "log10_lr": -1.2259114588936049,
+        "p_diff_at_least": 0.8293333333333334,
+        "p_same_at_least": 0.9666666666666667
+      },
+      {
+        "log10_lr": -1.1667791407133032,
+        "p_diff_at_least": 0.7966666666666666,
+        "p_same_at_least": 0.9518518518518518
+      },
+      {
+        "log10_lr": -1.1076468225330014,
+        "p_diff_at_least": 0.79,
+        "p_same_at_least": 0.9518518518518518
+      },
+      {
+        "log10_lr": -1.0485145043526996,
+        "p_diff_at_least": 0.784,
+        "p_same_at_least": 0.9444444444444444
+      },
+      {
+        "log10_lr": -0.9893821861723979,
+        "p_diff_at_least": 0.7793333333333333,
+        "p_same_at_least": 0.9407407407407408
+      },
+      {
+        "log10_lr": -0.9302498679920962,
+        "p_diff_at_least": 0.77,
+        "p_same_at_least": 0.9407407407407408
+      },
+      {
+        "log10_lr": -0.8711175498117945,
+        "p_diff_at_least": 0.7626666666666667,
+        "p_same_at_least": 0.9407407407407408
+      },
+      {
+        "log10_lr": -0.8119852316314927,
+        "p_diff_at_least": 0.7546666666666667,
+        "p_same_at_least": 0.9407407407407408
+      },
+      {
+        "log10_lr": -0.752852913451191,
+        "p_diff_at_least": 0.7453333333333333,
+        "p_same_at_least": 0.937037037037037
+      },
+      {
+        "log10_lr": -0.6937205952708894,
+        "p_diff_at_least": 0.7426666666666667,
+        "p_same_at_least": 0.937037037037037
+      },
+      {
+        "log10_lr": -0.6345882770905875,
+        "p_diff_at_least": 0.734,
+        "p_same_at_least": 0.937037037037037
+      },
+      {
+        "log10_lr": -0.5754559589102857,
+        "p_diff_at_least": 0.722,
+        "p_same_at_least": 0.9333333333333333
+      },
+      {
+        "log10_lr": -0.516323640729984,
+        "p_diff_at_least": 0.714,
+        "p_same_at_least": 0.9296296296296296
+      },
+      {
+        "log10_lr": -0.4571913225496824,
+        "p_diff_at_least": 0.6146666666666667,
+        "p_same_at_least": 0.8962962962962963
+      },
+      {
+        "log10_lr": -0.3980590043693806,
+        "p_diff_at_least": 0.4866666666666667,
+        "p_same_at_least": 0.7925925925925926
+      },
+      {
+        "log10_lr": -0.33892668618907873,
+        "p_diff_at_least": 0.4493333333333333,
+        "p_same_at_least": 0.7777777777777778
+      },
+      {
+        "log10_lr": -0.2797943680087771,
+        "p_diff_at_least": 0.4086666666666667,
+        "p_same_at_least": 0.7444444444444445
+      },
+      {
+        "log10_lr": -0.22066204982847548,
+        "p_diff_at_least": 0.36466666666666664,
+        "p_same_at_least": 0.725925925925926
+      },
+      {
+        "log10_lr": -0.16152973164817364,
+        "p_diff_at_least": 0.30866666666666664,
+        "p_same_at_least": 0.7074074074074074
+      },
+      {
+        "log10_lr": -0.10239741346787179,
+        "p_diff_at_least": 0.26866666666666666,
+        "p_same_at_least": 0.6703703703703704
+      },
+      {
+        "log10_lr": -0.043265095287570166,
+        "p_diff_at_least": 0.23066666666666666,
+        "p_same_at_least": 0.6518518518518519
+      },
+      {
+        "log10_lr": 0.01586722289273146,
+        "p_diff_at_least": 0.20733333333333334,
+        "p_same_at_least": 0.6222222222222222
+      },
+      {
+        "log10_lr": 0.0749995410730333,
+        "p_diff_at_least": 0.19133333333333333,
+        "p_same_at_least": 0.5962962962962963
+      },
+      {
+        "log10_lr": 0.13413185925333515,
+        "p_diff_at_least": 0.16333333333333333,
+        "p_same_at_least": 0.5888888888888889
+      },
+      {
+        "log10_lr": 0.19326417743363677,
+        "p_diff_at_least": 0.14266666666666666,
+        "p_same_at_least": 0.5777777777777777
+      },
+      {
+        "log10_lr": 0.2523964956139384,
+        "p_diff_at_least": 0.12933333333333333,
+        "p_same_at_least": 0.5592592592592592
+      },
+      {
+        "log10_lr": 0.31152881379424,
+        "p_diff_at_least": 0.11266666666666666,
+        "p_same_at_least": 0.5407407407407407
+      },
+      {
+        "log10_lr": 0.3706611319745421,
+        "p_diff_at_least": 0.09933333333333333,
+        "p_same_at_least": 0.5222222222222223
+      },
+      {
+        "log10_lr": 0.4297934501548437,
+        "p_diff_at_least": 0.08133333333333333,
+        "p_same_at_least": 0.5
+      },
+      {
+        "log10_lr": 0.48892576833514534,
+        "p_diff_at_least": 0.07133333333333333,
+        "p_same_at_least": 0.4777777777777778
+      },
+      {
+        "log10_lr": 0.5480580865154474,
+        "p_diff_at_least": 0.06066666666666667,
+        "p_same_at_least": 0.45925925925925926
+      },
+      {
+        "log10_lr": 0.607190404695749,
+        "p_diff_at_least": 0.054,
+        "p_same_at_least": 0.42592592592592593
+      },
+      {
+        "log10_lr": 0.6663227228760507,
+        "p_diff_at_least": 0.043333333333333335,
+        "p_same_at_least": 0.4111111111111111
+      },
+      {
+        "log10_lr": 0.7254550410563523,
+        "p_diff_at_least": 0.035333333333333335,
+        "p_same_at_least": 0.37407407407407406
+      },
+      {
+        "log10_lr": 0.7845873592366539,
+        "p_diff_at_least": 0.028,
+        "p_same_at_least": 0.34814814814814815
+      },
+      {
+        "log10_lr": 0.843719677416956,
+        "p_diff_at_least": 0.02266666666666667,
+        "p_same_at_least": 0.3148148148148148
+      },
+      {
+        "log10_lr": 0.9028519955972576,
+        "p_diff_at_least": 0.015333333333333332,
+        "p_same_at_least": 0.26296296296296295
+      },
+      {
+        "log10_lr": 0.9619843137775592,
+        "p_diff_at_least": 0.009333333333333334,
+        "p_same_at_least": 0.22592592592592592
+      },
+      {
+        "log10_lr": 1.0211166319578613,
+        "p_diff_at_least": 0.0033333333333333335,
+        "p_same_at_least": 0.17777777777777778
+      },
+      {
+        "log10_lr": 1.080248950138163,
+        "p_diff_at_least": 0.0006666666666666666,
+        "p_same_at_least": 0.12962962962962962
+      },
+      {
+        "log10_lr": 1.1393812683184645,
+        "p_diff_at_least": 0.0,
+        "p_same_at_least": 0.08148148148148149
+      },
+      {
+        "log10_lr": 1.1985135864987662,
+        "p_diff_at_least": 0.0,
+        "p_same_at_least": 0.003703703703703704
+      }
+    ]
+  },
+  "overall": {
+    "auc": 0.7792098765432098,
+    "cllr": 0.8365319535348152,
+    "ece": 0.22575956043777035,
+    "n_pairs": 1770,
+    "n_same": 270,
+    "n_val_diff": 600,
+    "n_val_same": 180
+  },
+  "rotation_search": false,
+  "run_id": "full3_seed0",
+  "split_protocol": "firearm"
+}

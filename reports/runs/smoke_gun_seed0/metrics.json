@@ -1,0 +1,19 @@
+{
+  "best_epoch": 2,
+  "best_val_auc": 0.6060000000000001,
+  "caveat": "synthetic cartridge cases unless data.root points at NBTRD/E3/NBIDE",
+  "config": "configs/smoke.yaml",
+  "git_commit": "c6688c4",
+  "n": {
+    "test": 10,
+    "train": 20,
+    "val": 10
+  },
+  "n_params": 15240,
+  "run_id": "smoke_gun_seed0",
+  "seed": 0,
+  "split_hash": "879b0e7d876ef6752c82b3add10ea0ab681f60c4",
+  "split_protocol": "firearm",
+  "test_auc": 0.495,
+  "wall_seconds": 4.3
+}
